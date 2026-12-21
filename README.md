@@ -2,7 +2,7 @@
 
 A local creative studio for Windows. Start with a storyboard, prepare an image or build an offline client review. The setup wizard checks your PC and recommends models for the tools you choose.
 
-**[Download the Windows beta](https://github.com/travisgalt/battlestation-releases/releases/download/v1.0.0-beta.1/Battlestation-Community-Windows.zip)** · [Release notes and checksums](https://github.com/travisgalt/battlestation-releases/releases/tag/v1.0.0-beta.1)
+**[Download Beta 2 for Windows](https://github.com/travisgalt/battlestation-releases/releases/download/v1.0.0-beta.2/Battlestation-Community-Windows.zip)** · [Release notes and checksums](https://github.com/travisgalt/battlestation-releases/releases/tag/v1.0.0-beta.2)
 
 ## First launch
 
